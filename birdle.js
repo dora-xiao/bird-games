@@ -428,7 +428,7 @@ function compareLinear(guessValue, answerValue) {
 
     return {
         status: "partial",
-        icon: guessValue > answerValue ? "higher" : "lower",
+        icon: guessValue < answerValue ? "higher" : "lower",
         text: guessValue.toLocaleString()
     };
 }
