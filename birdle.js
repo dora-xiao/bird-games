@@ -364,10 +364,7 @@ function compareCategorical(guess, answer, category) {
     }
 
     if (category === "food") {
-        if (
-            same(guess, "Omnivore") ||
-            same(answer, "Omnivore")
-        ) {
+        if (same(answer, "Omnivore")) {
             return {
                 status: "partial",
                 icon: "omnivore",
@@ -422,14 +419,14 @@ function compareLinear(guessValue, answerValue) {
         return {
             status: "correct",
             icon: "",
-            text: guessValue.toLocaleString()
+            text: `${guessValue.toLocaleString()}`
         };
     }
 
     return {
         status: "partial",
         icon: guessValue < answerValue ? "higher" : "lower",
-        text: guessValue.toLocaleString()
+        text: `${guessValue.toLocaleString()}`
     };
 }
 
@@ -570,6 +567,13 @@ function renderGuess(bird, animate = false) {
 
     CATEGORIES.forEach(category => {
         const result = compareTrait(bird, target, category);
+        if (category === "size" && result.status !== "na") {
+            result.text += " cm";
+        }
+
+        if (category === "weight" && result.status !== "na") {
+            result.text += " g";
+        }
 
         const tile = document.createElement("div");
         tile.className = `guess-tile ${result.status}`;
@@ -730,8 +734,7 @@ function updateDropdown() {
         option.textContent = bird.species_name;
         option.setAttribute("role", "option");
 
-        option.addEventListener("pointerdown", event => {
-            event.preventDefault();
+        option.addEventListener("click", () => {
             submitGuess(bird);
         });
 
