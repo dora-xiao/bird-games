@@ -4,49 +4,161 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#101211">
+    <meta name="theme-color" content="#1c1b22">
+    <meta name="description" content="Guess the mystery bird in Birdle.">
     <title>Birdle | Bird Games</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="game.js" defer></script>
+    <link rel="stylesheet" href="birdle.css">
+    <script src="birdle.js" defer></script>
 </head>
+
 <body data-game="birdle">
 
-    <main class="game-page">
-        <div class="container">
+    <main class="birdle-page">
 
-            <header class="game-header">
-                <a class="back-link" href="index.html">
-                    ← Back
+        <div class="birdle-container">
+
+            <header class="birdle-header">
+
+                <a href="index.html" class="back-button"
+                   aria-label="Back to Bird Games">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="m15 18-6-6 6-6"/>
+                    </svg>
                 </a>
 
                 <h1>BIRDLE</h1>
+
+                <button id="new-game" class="new-game-button">
+                    New Game
+                </button>
+
             </header>
 
-            <section class="game-content">
+            <!-- Hints -->
+            <section class="hint-container">
 
-                <div class="game-intro">
-                    <p>Test your bird knowledge.</p>
-                </div>
+                <div class="hint-grid">
 
-                <div class="game-area">
-                    <div class="game-placeholder">
-                        <h2 id="game-message">Loading game...</h2>
-                        <p id="game-description">
-                            Your game is being prepared.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="game-actions">
-                    <button class="primary-button" id="new-game">
-                        New Game
+                    <button class="hint-tile locked"
+                            data-hint="sound"
+                            aria-label="Sound hint"
+                            disabled>
+                        <svg viewBox="0 0 24 24">
+                            <path d="M11 5 6 9H3v6h3l5 4V5Z"/>
+                            <path d="M15.5 8.5a5 5 0 0 1 0 7"/>
+                            <path d="M19 5a10 10 0 0 1 0 14"/>
+                        </svg>
                     </button>
+
+                    <button class="hint-tile locked"
+                            data-hint="scientific"
+                            aria-label="Scientific name hint"
+                            disabled>
+                        <span class="hint-aa">Aa</span>
+                    </button>
+
+                    <button class="hint-tile locked"
+                            data-hint="alternate"
+                            aria-label="Alternate photo hint"
+                            disabled>
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 3c-4.2 0-7 3.8-7 8 0 5 7 10 7 10s7-5 7-10c0-4.2-2.8-8-7-8Z"/>
+                            <circle cx="12" cy="10" r="2"/>
+                        </svg>
+                    </button>
+
+                    <button class="hint-tile locked"
+                            data-hint="main"
+                            aria-label="Main photo hint"
+                            disabled>
+                        <svg viewBox="0 0 24 24" class="filled-bird">
+                            <path d="M12 3c-4.2 0-7 3.8-7 8 0 5 7 10 7 10s7-5 7-10c0-4.2-2.8-8-7-8Z"/>
+                            <circle cx="12" cy="10" r="2"/>
+                        </svg>
+                    </button>
+
                 </div>
 
-                <p class="status" id="game-status"></p>
+                <div class="hint-progress" id="hint-progress">
+                    Hints unlock after 3 incorrect guesses
+                </div>
 
             </section>
+
+            <!-- Search -->
+            <section class="search-section">
+
+                <div class="search-wrapper">
+
+                    <input
+                        type="text"
+                        id="bird-search"
+                        placeholder="Search for a bird..."
+                        autocomplete="off"
+                        spellcheck="false"
+                        aria-label="Search for a bird"
+                    >
+
+                    <div
+                        class="search-dropdown"
+                        id="search-dropdown"
+                        role="listbox"
+                        hidden>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Guess grid -->
+            <section class="guesses-section">
+
+                <div class="guess-grid-header">
+                    <div class="guess-label">Bird</div>
+                    <div>Habitat</div>
+                    <div>Diet</div>
+                    <div>Size</div>
+                    <div>Weight</div>
+                    <div>Nesting</div>
+                    <div>Behavior</div>
+                    <div>Status</div>
+                    <div>Order</div>
+                    <div>Family</div>
+                </div>
+
+                <div id="guess-list" class="guess-list"></div>
+
+            </section>
+
+            <!-- Modal -->
+            <div id="hint-modal" class="hint-modal" hidden>
+
+                <div class="modal-backdrop"></div>
+
+                <div
+                    class="modal-content"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-labelledby="modal-title">
+
+                    <button
+                        id="modal-close"
+                        class="modal-close"
+                        aria-label="Close popup">
+                        &times;
+                    </button>
+
+                    <h2 id="modal-title"></h2>
+
+                    <div id="modal-body"></div>
+
+                </div>
+
+            </div>
+
         </div>
+
     </main>
 
 </body>

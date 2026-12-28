@@ -1,0 +1,628 @@
+
+:root {
+    --bg: #1c1b22;
+    --surface: #26252e;
+    --surface-hover: #302e3a;
+    --border: #3b3948;
+    --text: #eeedf3;
+    --muted: #aaa7b8;
+    --accent: #b9a7e8;
+    --accent-hover: #cbbcf2;
+
+    --green: #397b55;
+    --green-bg: #244b37;
+    --orange: #b77b39;
+    --orange-bg: #634725;
+    --red: #a74d58;
+    --red-bg: #572d37;
+    --na: #44434c;
+}
+
+.birdle-page {
+    min-height: 100vh;
+    padding: 26px 0 60px;
+}
+
+.birdle-container {
+    width: min(100% - 40px, 900px);
+    margin: 0 auto;
+}
+
+/* Header */
+
+.birdle-header {
+    height: 44px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.birdle-header h1 {
+    margin: 0;
+    font-size: 1.65rem;
+    font-weight: 650;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.back-button {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 36px;
+    height: 36px;
+    color: var(--muted);
+    transition: color 0.2s;
+}
+
+.back-button:hover {
+    color: var(--text);
+}
+
+.back-button svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.new-game-button {
+    justify-self: end;
+    padding: 9px 14px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.new-game-button:hover {
+    background: var(--surface-hover);
+    border-color: var(--accent);
+}
+
+/* Hints */
+
+.hint-container {
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: rgba(38, 37, 46, 0.5);
+    margin-bottom: 20px;
+}
+
+.hint-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 54px);
+    justify-content: center;
+    gap: 12px;
+}
+
+.hint-tile {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 54px;
+    height: 54px;
+    padding: 12px;
+    border: 1px solid var(--accent);
+    border-radius: 9px;
+    background: var(--surface);
+    color: var(--accent);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.hint-tile svg {
+    width: 27px;
+    height: 27px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.hint-tile .filled-bird {
+    fill: currentColor;
+    stroke: currentColor;
+}
+
+.hint-aa {
+    font-size: 1.25rem;
+    font-weight: 650;
+}
+
+.hint-tile.locked {
+    border-color: var(--border);
+    background: #302f37;
+    color: #686671;
+    cursor: not-allowed;
+}
+
+.hint-tile.unlocked:hover {
+    background: #393343;
+    transform: translateY(-2px);
+}
+
+.hint-progress {
+    color: var(--muted);
+    font-size: 0.75rem;
+    text-align: center;
+    margin-top: 12px;
+}
+
+/* Search */
+
+.search-section {
+    position: relative;
+    z-index: 20;
+    margin-bottom: 22px;
+}
+
+.search-wrapper {
+    position: relative;
+}
+
+#bird-search {
+    display: block;
+    width: 100%;
+    height: 48px;
+    padding: 0 15px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font: inherit;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s, opacity 0.2s;
+}
+
+#bird-search:focus {
+    border-color: var(--accent);
+}
+
+#bird-search::placeholder {
+    color: #85818f;
+}
+
+#bird-search:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.search-dropdown {
+    position: absolute;
+    z-index: 100;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    max-height: min(280px, calc(100vh - 180px));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: #302e39;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+}
+
+.search-dropdown[hidden] {
+    display: none;
+}
+
+.search-option {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+    background: transparent;
+    color: var(--text);
+    border: 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    text-align: left;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.search-option:last-child {
+    border-bottom: 0;
+}
+
+.search-option:hover,
+.search-option.active {
+    background: #403b4c;
+    color: var(--accent);
+}
+
+.search-empty {
+    padding: 14px;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* Guess grid */
+
+.guesses-section {
+    width: 100%;
+}
+
+.guess-grid-header,
+.guess-row {
+    display: grid;
+    grid-template-columns:
+        132px
+        repeat(9, minmax(58px, 1fr));
+    gap: 5px;
+    min-width: 0;
+}
+
+.guess-grid-header {
+    margin-bottom: 8px;
+    color: var(--muted);
+    text-align: center;
+    font-size: 0.62rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.guess-grid-header > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.guess-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.guess-row {
+    align-items: stretch;
+    animation: guess-enter 0.25s ease-out;
+}
+
+@keyframes guess-enter {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.guess-bird {
+    position: relative;
+    min-width: 0;
+    height: 76px;
+    overflow: hidden;
+    border-radius: 7px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.guess-bird img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.guess-bird-name {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 17px 4px 5px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.88));
+    color: white;
+    font-size: 0.66rem;
+    font-weight: 650;
+    text-align: center;
+    overflow-wrap: anywhere;
+    line-height: 1.2;
+}
+
+.guess-tile {
+    position: relative;
+    min-width: 0;
+    min-height: 76px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 5px 3px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    color: white;
+    text-align: center;
+    font-size: 0.66rem;
+    font-weight: 600;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.guess-tile::before {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    opacity: 0.19;
+    pointer-events: none;
+}
+
+.guess-tile > span {
+    position: relative;
+    z-index: 1;
+}
+
+.guess-tile.correct {
+    background: var(--green-bg);
+    border-color: var(--green);
+}
+
+.guess-tile.partial {
+    background: var(--orange-bg);
+    border-color: var(--orange);
+}
+
+.guess-tile.wrong {
+    background: var(--red-bg);
+    border-color: var(--red);
+}
+
+.guess-tile.na {
+    background: var(--na);
+    border-color: #56545e;
+    color: #c5c3cc;
+}
+
+.guess-tile.water::before {
+    content: "💧";
+}
+
+.guess-tile.plant::before {
+    content: "🍃";
+}
+
+.guess-tile.bug::before {
+    content: "🐛";
+}
+
+.guess-tile.meat::before {
+    content: "🍖";
+}
+
+.guess-tile.food-plant::before {
+    content: "🍃";
+}
+
+.guess-tile.omnivore::before {
+    content: "🍽";
+}
+
+.guess-tile.higher::before {
+    content: "↑";
+    font-size: 2.8rem;
+    font-weight: 400;
+}
+
+.guess-tile.lower::before {
+    content: "↓";
+    font-size: 2.8rem;
+    font-weight: 400;
+}
+
+.guess-tile.na::before {
+    content: "";
+}
+
+.guess-list:empty::after {
+    content: "";
+}
+
+/* Modal */
+
+.hint-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.hint-modal[hidden] {
+    display: none;
+}
+
+.modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(9, 8, 13, 0.8);
+    backdrop-filter: blur(4px);
+}
+
+.modal-content {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 480px);
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 26px;
+    background: #292731;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 20px 70px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.modal-content h2 {
+    margin: 0 30px 20px;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: var(--text);
+}
+
+.modal-scientific {
+    color: var(--accent);
+    font-size: 1.15rem;
+    font-style: italic;
+}
+
+.modal-image {
+    width: 100%;
+    max-height: 60vh;
+    object-fit: contain;
+    border-radius: 9px;
+}
+
+.modal-caption {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+.modal-audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+@media (max-width: 650px) {
+    .birdle-container {
+        width: calc(100% - 24px);
+    }
+
+    .birdle-page {
+        padding-top: 18px;
+    }
+
+    .birdle-header {
+        margin-bottom: 25px;
+    }
+
+    .birdle-header h1 {
+        font-size: 1.45rem;
+    }
+
+    .new-game-button {
+        padding: 8px 10px;
+        font-size: 0.75rem;
+    }
+
+    .hint-container {
+        padding: 13px;
+    }
+
+    .guess-grid-header,
+    .guess-row {
+        grid-template-columns: 112px repeat(9, 58px);
+        gap: 4px;
+    }
+
+    .guesses-section {
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding-bottom: 8px;
+        scrollbar-width: thin;
+        scrollbar-color: var(--border) transparent;
+    }
+
+    .guess-grid-header,
+    .guess-list {
+        width: max-content;
+    }
+
+    .guess-grid-header {
+        width: max-content;
+    }
+
+    .guess-grid-header > div {
+        width: 58px;
+        font-size: 0.58rem;
+    }
+
+    .guess-grid-header > div:first-child {
+        width: 112px;
+    }
+
+    .guess-row {
+        width: max-content;
+    }
+
+    .guess-bird {
+        width: 112px;
+        height: 72px;
+    }
+
+    .guess-tile {
+        width: 58px;
+        min-height: 72px;
+        font-size: 0.62rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .guess-grid-header,
+    .guess-row {
+        grid-template-columns: 100px repeat(9, 54px);
+    }
+
+    .guess-bird {
+        width: 100px;
+    }
+
+    .guess-grid-header > div {
+        width: 54px;
+    }
+
+    .guess-grid-header > div:first-child {
+        width: 100px;
+    }
+
+    .guess-tile {
+        width: 54px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .guess-row {
+        animation: none;
+    }
+
+    * {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
