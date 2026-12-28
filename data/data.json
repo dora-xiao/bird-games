@@ -835,7 +835,13 @@
             "Barnacle Goose sightings in eastern North America\u2014usually along the Atlantic Coast from Newfoundland to Virginia\u2014have been on the rise in the 21st century. These sightings are usually of single individuals mixed into Canada Goose flocks during migration or winter.",
             "The oldest known wild Barnacle Goose lived 27 years."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "22.8-27.9 in (58-71 cm)",
+                "weight": "52.9-77.6 oz (1500-2200 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-5 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -1510,7 +1516,13 @@
             "In their native range, Egyptian Geese occasionally perch on hippopotamuses to feed on plant and animal matter the enormous mammals stir up.",
             "Egyptian Geese in South Africa feed mainly on corn, but switch up their diet when they are molting to add in algae, pondweed, and Bermuda grass."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "24.8-28.7 in (63-73 cm)",
+                "weight": "52.9-82.8 oz (1500-2348 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "5-11 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -2253,7 +2265,13 @@
         "behavior": "Dabbler",
         "conservation": "Vulnerable",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": null,
+                "weight": "18.2-24.4 oz (517-693 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -2400,7 +2418,13 @@
             "The Mexican Duck was described scientifically as a distinct species in 1886 and was long considered one of three North American \u201cblack duck\u201d species, along with American Black Duck and Mottled Duck. But in 1973, the American Ornithologists\u2019 Union reclassified Mexican Duck as a subspecies of Mallard. The decision stood until 2020, when the American Ornithological Society re-elevated Mexican Duck to full species status based on genomic data.",
             "One of the Spanish names for Mexican Duck is \u201cpato garbancero,\u201d referencing its fondness for garbanzo beans."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "17.7-21.6 in (45-55 cm)",
+                "weight": "29.9-43.9 oz (849-1243 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-10 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -3089,7 +3113,13 @@
             "Tufted Ducks lay 8-11 eggs in their own nests, but sometimes also lay eggs in their neighbors' nests. It's fairly common in ducks and is known as \"egg dumping.\" This tactic can result in as many as 22 eggs in a single Tufted Duck nest, with that female caring for all the young after they hatch.",
             "Tufted Duck is a rare but regular visitor to North America, with records from 30 U.S. states and all 10 Canadian provinces. These vagrants are usually single birds that associate with flocks of scaup or Ring-necked Ducks."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "15.8-18.5 in (40-47 cm)",
+                "weight": "21.2-36.0 oz (600-1020 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "8-11 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -6438,7 +6468,18 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "male": {
+                "length": "24.8-29.1 in (63-74 cm)",
+                "weight": "28.0-40.6 oz (795-1150 g)",
+                "wingspan": null
+            },
+            "female": {
+                "length": "19.7-23.6 in (50-60 cm)",
+                "weight": "19.9-36.2 oz (564-1025 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "5-10 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -6493,7 +6534,18 @@
             "Indian Peafowl are so spectacular that they've been valued by people for millennia. They were introduced to parts of the Middle East nearly 3,000 years ago.",
             "When the male fans his spectacular train, he reveals bright chestnut feathers underneath. These are actually the primary feathers of his wings which he fans out to accentuate the display."
         ],
-        "size": {},
+        "size": {
+            "male": {
+                "length": "76.8-88.6 in (195-225 cm)",
+                "weight": "141.1-211.6 oz (4000-6000 g)",
+                "wingspan": null
+            },
+            "female": {
+                "length": "37.4 in (95 cm)",
+                "weight": "97.0-141.1 oz (2750-4000 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-10 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -6551,7 +6603,18 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "male": {
+                "length": "25.6-30.7 in (65-78 cm)",
+                "weight": "23.7-51.1 oz (672-1450 g)",
+                "wingspan": null
+            },
+            "female": {
+                "length": "16.1-18.1 in (41-46 cm)",
+                "weight": "17.1-37.0 oz (485-1050 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -6609,7 +6672,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "11.8-13.8 in (30-35 cm)",
+                "weight": "9.0-14.7 oz (255-418 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-10 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -6673,7 +6742,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "12.2-14.2 in (31-36 cm)",
+                "weight": "10.0-20.0 oz (283-566 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "7-12 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -6805,7 +6880,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "15.0-16.9 in (38-43 cm)",
+                "weight": "37.0-56.1 oz (1050-1590 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-10 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -6932,7 +7013,13 @@
             "Common Wood-Pigeons build simple stick nests that can look flimsy\u2014sometimes it\u2019s even possible to look up through a nest and see the eggs inside. But these nests prove sturdy, with some used for up to four broods in a single year, and others used in successive years.",
             "Pigeons and doves feed their young chicks a nutritious substance called crop milk, made by both parents from cells lining their crop (lower esophagus). Crop milk is not related to actual milk, but it\u2019s the main food for nestlings up to a week old, after which the adults gradually feed the chicks more solid food."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "16.1-17.7 in (41-45 cm)",
+                "weight": "10.0-24.3 oz (284-690 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-3 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -7061,7 +7148,13 @@
             "What color is a Red-billed Pigeon\u2019s bill? You have to put the common and scientific names together to get the answer. The \"flavirostris\" part of the scientific name means \u201cyellow bill\u201d and describes the tip of the bill. Putting this together with the common name leads to the right answer: a pigeon with a yellowish bill and a red base.",
             "Red-billed Pigeons build minimalist nests\u2014one consisted of just 45 twigs\u2014but they have a very specific construction process. One individual sits continuously on the nest, while the other member of the pair looks for nesting material, delivering a single twig to its mate every 5 minutes or so, and then immediately heading off again in search of the next twig."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "11.8-14.6 in (30-37 cm)",
+                "weight": "8.8 oz (250 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1 egg",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -7281,7 +7374,13 @@
         "fun_facts": [
             "The Ringed Turtle-Dove seems to have had the fear of large, strange, or moving creatures bred out of it more than any other domesticated bird, and individuals are readily made hand-tame. The recognition of predatory birds remains, however, and it shows standard hawk-escaping dove behavior. One common response to a hawk is to \"freeze\" motionless. This behavior undoubtedly worked well with its normal, darker plumage in its natural habitat, but the pale domesticated form stands out conspicuously against green lawns."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "10.2-10.6 in (26-27 cm)",
+                "weight": "4.6-5.9 oz (130-166 g)",
+                "wingspan": "17.7-19.7 in (45-50 cm)"
+            }
+        },
         "clutch_size": "2 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -7327,7 +7426,13 @@
         "behavior": "Ground Forager",
         "conservation": "Low Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": null,
+                "weight": "5.1-6.0 oz (144-171 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -7379,7 +7484,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "8.1-8.5 in (20.5-21.5 cm)",
+                "weight": "1.8-2.5 oz (50-72 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -7583,7 +7694,13 @@
             "The second part of Ruddy Ground Dove\u2019s scientific name, Columbina talpacoti , comes from the Nahuatl/Aztec name Tlapalcocotli , meaning \u201cred dove.\u201d The Ruddy Ground Dove has sometimes been called Talpacoti, Talpacote Dove, or Talpacoti\u2019s Dove.",
             "The first record of Ruddy Ground Dove in the United States was in Texas in 1975. Since then, Ruddy Ground Dove has occurred in eight U.S. states, and it is now an annual visitor to Arizona."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "6.5-7.1 in (16.5-18 cm)",
+                "weight": "1.4-2.0 oz (40-56.5 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-2 eggs",
         "brood_count": "1-5 broods",
         "egg_length": null,
@@ -7871,7 +7988,13 @@
             "Sandgrouse are a unique group of 16 species that somewhat resemble pigeons but are currently placed in their own order, Pterocliformes. At various times in the past, ornithologists have grouped them with pheasants and grouse, with pigeons and doves, and with various shorebird families. Their closest relatives are currently thought to be the mesites, a family of three enigmatic species endemic to Madagascar.",
             "Chestnut-bellied Sandgrouse\u2019s genus name, Pterocles , is Greek for \u201cnotable wing\u201d or \u201csplendid wing\u201d\u2014a fitting description of the male\u2019s rich gold wing patches."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "12.2-13.0 in (31-33 cm)",
+                "weight": "4.9-10.2 oz (140-290 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -8190,7 +8313,13 @@
             "Nestling Common Squirrel-Cuckoos have bold white spots on the roof of their mouth, along with a white spot on the tongue. Many other cuckoo species also have odd mouth decorations but the exact purpose is unknown. One suggestion is that these bold markings help adults find and feed their chicks, while another suggests that they are warning spots to potential nest predators.",
             "Common Cuckoo and many other cuckoos around the world are famous\u2014or infamous\u2014for laying their eggs in the nests of other species and leaving the host parents to raise their young. But not the Common Squirrel-Cuckoo\u2014it takes a more normal approach to parenting, with both sexes incubating their own eggs and feeding their nestlings."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "15.8-19.7 in (40-50 cm)",
+                "weight": "2.6-4.8 oz (73-137 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-3 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -8722,7 +8851,13 @@
             "For a long time, a big part of Antillean Nighthawks\u2019 lives was a complete mystery\u2014nobody knew where they went after the breeding season. But in 2013, researchers attached a lightweight geolocator to a female on the island of Guadeloupe and discovered that she spent the nonbreeding season about 2,100 km (1,300 miles) to the south, in Amazonas, Brazil. This inspired Colombian ornithologists to double-check museum specimens from Colombia identified as Common Nighthawk. Confirming their hunch, they found two specimens of Antillean Nighthawk\u2014a new addition to the species list for the world\u2019s most bird-rich country.",
             "The male's distinctive vocalization\u2014the best way to differentiate Antillean from Common Nighthawk\u2014has inspired colorful local names throughout the Caribbean, such as \u201cgimme-me-bit,\u201d \u201cpiramidig,\u201d and \u201crickery-dick.\u201d"
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "8.5 in (21.5 cm)",
+                "weight": "1.8 oz (50 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-2 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -9042,7 +9177,13 @@
             "Buff-collared Nightjar\u2019s distinctive song has inspired several colorful names for the species, including \u201ccookacheea\u201d and \u201cpr\u00e9stame-tu-cuchillo,\u201d which is Spanish for \u201clend me your knife.\u201d",
             "Ornithologists first documented Buff-collared Nightjar in the United States in 1958, in New Mexico. Two years later they found it in neighboring Arizona, where it remains very rare: it is known from fewer than 20 sites in the U.S., and in most years the number of singing birds detected is in single digits."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "8.7-9.1 in (22-23 cm)",
+                "weight": "1.7 oz (48 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -10427,7 +10568,13 @@
             "Here\u2019s a \u201cCold Fact\u201d about White-eared Hummingbird: Mexican ornithologists have documented this tiny bird, which weighs about the same as three paper clips, successfully breeding in temperatures as low as 2\u00b0C. The nest with two chicks was 2,900 meters (9,500 feet) high in the mountains of Oaxaca in February.",
             "White-eared Hummingbirds range from Nicaragua to northern Mexico, and they are also uncommon visitors (and occasional breeders) in the southwestern United States. They are nearly annual visitors to southeastern Arizona and turn up in Texas in many years. On rare occasions, individuals show up as far away as Alabama, Michigan, and Mississippi."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.5-3.9 in (9-10 cm)",
+                "weight": "0.1-0.1 oz (3-4 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -11167,7 +11314,13 @@
         "behavior": "Surface Dive",
         "conservation": "Near Threatened",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "15.0 in (38 cm)",
+                "weight": null,
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -13153,7 +13306,13 @@
             "Bristle-thighed Curlews fly nonstop for at least 4,000 km (2,500 miles) from Alaska to nonbreeding areas in the Northwestern Hawaiian Islands. Some individuals continue an additional 2,000 km (1,250 miles) without stopping to reach islands in the South Pacific. To fuel these marathon flights, Bristle-thighed Curlews put on weight throughout the nonbreeding season, resulting in some of the highest fat loads ever recorded in shorebirds.",
             "The name \u201cBristle-thighed\u201d refers to feathers on the thigh that have narrow, extra-long shafts whose tips extend up to 5 cm (2 inches) beyond the webs of the feathers. Their function remains a mystery."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "15.8-17.3 in (40-44 cm)",
+                "weight": "10.9-28.2 oz (310-800 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-4 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -13438,7 +13597,13 @@
             "One way Bar-tailed Godwits keep their chicks safe is by nesting close to species that aggressively mob predators to drive them away. These include birds like Black-bellied Plover, Whimbrel, and Long-tailed Jaeger, which Bar-tailed Godwits join in chasing away raptors, cranes, jaegers, gulls, and ravens. The association lasts even after godwit chicks leave the nest; they often form groups with other shorebird chicks (Black-bellied Plover, American and Pacific Golden-Plovers, Whimbrel, Bristle-thighed Curlew, and Dunlin) and Long-tailed Jaeger.",
             "The oldest recorded Bar-tailed Godwit was at least 36 years, 1 month old when it was recaptured by researchers in the United Kingdom in August 2008."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "14.6-15.3 in (37-39 cm)",
+                "weight": "7.0-25.4 oz (200-720 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-5 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -15373,7 +15538,18 @@
             "The female of this species is sometimes known as a \"Reeve.\"",
             "The oldest banded Ruff on record was 13 years and 11 months old."
         ],
-        "size": {},
+        "size": {
+            "male": {
+                "length": "10.2-12.6 in (26-32 cm)",
+                "weight": "4.6-9.0 oz (130-254 g)",
+                "wingspan": null
+            },
+            "female": {
+                "length": "7.9-9.8 in (20-25 cm)",
+                "weight": "2.5-6.0 oz (70-170 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-4 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -15424,7 +15600,13 @@
             "Like good neighbors, Sharp-tailed Sandpipers and Pectoral Sandpipers seem to give each other some space to limit disputes. The breeding territories of these two similar species overlap extensively, but they are rarely aggressive towards each other. This may be because Sharp-tailed Sandpipers nest at least 33 m (110 feet) from Pectoral Sandpipers, even though Sharp-tailed Sandpipers nest closer to other shorebird species.",
             "The Sharp-tailed Sandpiper was described to science in 1821, based on a specimen from Java, (part of present-day Indonesia), but its nest was not documented until 1957, when K. A. Vorobiev found a single nest in the Russian Far East."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "6.7-8.7 in (17-22 cm)",
+                "weight": "1.9-4.0 oz (53-114 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-4 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -15491,7 +15673,13 @@
             "After migrating to the Arctic from as far away as South Africa, male Curlew Sandpipers only stay for about 10 days to breed before heading back south. Females stay longer to incubate eggs and care for chicks, but as soon as the young are independent (at 2\u20133 weeks of age), females also take off to the south.",
             "With its penchant for flying long distances, Curlew Sandpiper can turn up just about anywhere. This species is a rare but regular visitor to North America, where it has occurred in at least 45 U.S. states and all 10 Canadian provinces."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "7.1-7.5 in (18-19 cm)",
+                "weight": "1.6-3.6 oz (44-102 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -18205,7 +18393,13 @@
             "In 2018, a team of ornithologists discovered Red-legged Kittiwakes breeding on St. Matthew Island, some 400 km (250) miles north of St. Paul Island in the Pribilofs. This apparently recent colonization represents the farthest north nesting location known for the species.",
             "Red-legged Kittiwakes have larger eyes than Black-legged Kittiwakes, but ornithologists aren\u2019t entirely sure why. This may be an adaptation for nocturnal foraging, but both kittiwake species feed day and night. Another suggested explanation is that the larger eyes help Red-legged Kittiwakes forage during the dark boreal winter, but a 2021 study found that during the nonbreeding season, they forage primarily in the first hour after sunrise."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "13.9-15.4 in (35.3-39.2 cm)",
+                "weight": "10.4-17.3 oz (296-489 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1 egg",
         "brood_count": null,
         "egg_length": null,
@@ -18509,7 +18703,13 @@
             "Gulls are notorious for stealing food, and Black-headed Gulls often target Northern Lapwings, European Golden-Plovers, and other shorebirds. They seem to get better at robbery (the technical term is kleptoparasitism) as they get older.",
             "Black-headed Gull colonies are a magnet for other nesting species, with Sandwich Terns, Common Terns, Arctic Terns, and Pied Avocets just some of the species that breed in or alongside gull colonies."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "14.6-16.9 in (37-43 cm)",
+                "weight": "6.9-11.5 oz (195-325 g)",
+                "wingspan": "37.0-43.3 in (94-110 cm)"
+            }
+        },
         "clutch_size": "1-4 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -19030,7 +19230,13 @@
             "Yellow-footed Gull has the smallest estimated population of any North American gull, with just 40,000 breeding individuals nesting on islands in the Gulf of California.",
             "Yellow-footed Gull breeds only in Mexico\u2019s Gulf of California, but since it first appeared in the U.S. in the 1960s, this species has become an annual visitor to California\u2019s Salton Sea\u2014the only reliable place to see it in the United States."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "27.2 in (69 cm)",
+                "weight": "41.4-51.9 oz (1173-1470 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-5 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -19291,7 +19497,13 @@
             "Alaska is the only place in North America where Vega Gull regularly occurs. But since the start of the 21st century, vagrant individuals have turned up at far-flung spots in the Lower 48 states of the U.S., including Massachusetts, Florida, Texas, and California.",
             "Vega Gull is named after the Swedish vessel SS Vega , which was the first ship to successfully navigate the Northeast Passage north of Russia and the first to travel completely around Eurasia. The gull was described to science based on specimens collected in northeastern Siberia during the Vega expedition of 1878 to 1880."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "21.6-26.4 in (55-67 cm)",
+                "weight": "46.5-48.3 oz (1318-1368 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-4 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -19776,7 +19988,13 @@
         "fun_facts": [
             "Gulls are capable fliers that can turn up in unexpected places, and Slaty-backed Gull is no exception. This East Asian species has been found in at least 30 U.S. states (even Florida and Hawaii) and 12 Canadian provinces/territories. And ever since a 2008 sighting in Lithuania, they now show up nearly every year in Europe."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "21.6-26.4 in (55-67 cm)",
+                "weight": "37.0-59.8 oz (1050-1695 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-4 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -19999,7 +20217,13 @@
         "fun_facts": [
             "In 2025, ornithologists split White Tern into three species\u2014Blue-billed White-Tern, Little White-Tern, and Atlantic White-Tern\u2014based on differences in bill size, shape, and color; tail shape; and vocalizations. Blue-billed White-Tern is the most widespread of the three species, occurring on islands across the Indian and Pacific Oceans, while Little White-Tern has a restricted range in the South Pacific and Atlantic White-Tern is limited to a few islands in the South Atlantic."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "9.1-13.0 in (23-33 cm)",
+                "weight": "2.7-5.5 oz (77-157 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -20051,7 +20275,13 @@
         "behavior": "Dabbler",
         "conservation": "Low Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "15.0-15.8 in (38-40 cm)",
+                "weight": "6.0-6.7 oz (170-190 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -20109,7 +20339,13 @@
         "behavior": "Dabbler",
         "conservation": "Low Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "13.8-15.8 in (35-40 cm)",
+                "weight": "3.0-4.9 oz (85-140 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -20178,7 +20414,13 @@
             "Researchers knew little about Sooty Tern movements at sea until the early 21st century, when details began to emerge about just how far they travel. Adults breeding on Ascension Island in the South Atlantic travel as far as 2,900 km (1,800 miles) from the island. Adults breeding on Bird Island in the Seychelles, western Indian Ocean, may fly as far as 8,700 km (5,400 miles) from their breeding sites. In all, individual Sooty Terns logged around 50,000 km of flight during the nonbreeding season\u2014typically without touching land the whole time.",
             "The oldest known Sooty Tern was banded in Africa in November 1975 and recaptured and released during banding operations in March 2011, making it 35 years and 9 months old."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "14.2-17.7 in (36-45 cm)",
+                "weight": "7.0 oz (200 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -20244,7 +20486,13 @@
         "fun_facts": [
             "Bridled Terns have several colorful colloquial names, including dog tern, egg bird, and booby. The first name is a reference to Bridled Tern\u2019s dog-like calls, while the latter two names are shared with the similar Sooty Tern."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "11.8-12.6 in (30-32 cm)",
+                "weight": "3.9-6.3 oz (110-180 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -21199,7 +21447,13 @@
             "Nearly the entire American Flamingo population (about 200,000 individuals) occurs in the Caribbean. There is also a small, isolated population of 400\u2013500 birds on the Galapagos Islands. Though they're the same species, these Galapagos flamingos are shorter, lay smaller eggs, build nests with rocks (rather than mud), and are somewhat genetically different from their Caribbean counterparts.",
             "The oldest American Flamingo on record was at least 49 years old. An individual recovered in the Bahamas in 2019 was originally banded there in 1970."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "47.2-57.1 in (120-145 cm)",
+                "weight": "74.1-144.6 oz (2100-4100 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-2 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -21867,7 +22121,13 @@
         "fun_facts": [
             "Tropicbirds are elegant, mostly white seabirds, so they might seem like a kind of tern. But interestingly, they are not very closely related to terns (which are members of the order Charadriiformes). Ornithologists long placed tropicbirds in the order Pelecaniformes, together with pelicans, herons, and ibises, but genetic evidence shows that they belong in their own order, Phaetontiformes. Rather surprisingly, tropicbirds\u2019 closest relatives are two very distinctive landbirds: the Sunbittern of Central and South America and the Kagu of New Caledonia."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "23.6-31.5 in (60-80 cm)",
+                "weight": "7.8-14.5 oz (220-410 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -21933,7 +22193,13 @@
         "fun_facts": [
             "Tropicbirds are elegant, mostly white seabirds, so they might seem like a kind of tern. But interestingly, they are not very closely related to terns (which are members of the order Charadriiformes). Ornithologists long placed tropicbirds in the order Pelecaniformes, together with pelicans, herons, and ibises, but genetic evidence shows that they belong in their own order, Phaetontiformes. Rather surprisingly, tropicbirds\u2019 closest relatives are two very distinctive landbirds: the Sunbittern of Central and South America and the Kagu of New Caledonia."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "31.5-40.2 in (80-102 cm)",
+                "weight": "21.2-29.4 oz (600-835 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -22080,7 +22346,13 @@
             "The Arctic Loon, known as Black-throated Diver in Europe and Asia, is extremely similar to Pacific Loon and the two were treated as a single species until 1985.",
             "There are only five loon species in the world, but not all loons dive the same way. Arctic and Pacific Loons extend their neck and make a slight leap before diving, while the larger Common and Yellow-billed Loons put their head into the water, tip their body forward, and sink into the water without a leap."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "22.8-28.7 in (58-73 cm)",
+                "weight": "45.9-119.9 oz (1300-3400 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-3 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -22329,7 +22601,18 @@
             "Yellow-billed Loons choose an unusual time to replace all of their wing feathers. They are flightless for 4\u20136 weeks on their nonbreeding grounds just before spring migration as they replace all of their primaries and secondaries nearly simultaneously.",
             "The oldest recorded Yellow-billed Loon was at least 10 years and 1 month old when it was found dead in Alaska in 2006."
         ],
-        "size": {},
+        "size": {
+            "male": {
+                "length": "33.1-36.2 in (84-92 cm)",
+                "weight": "169.3-225.8 oz (4800-6400 g)",
+                "wingspan": null
+            },
+            "female": {
+                "length": "30.3-32.7 in (77-83 cm)",
+                "weight": "130.5-204.6 oz (3700-5800 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-2 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -22657,7 +22940,13 @@
             "While Leach\u2019s Storm-Petrels are incubating eggs, their mates take extended foraging trips that usually last four days and cover more than 1,400 km (870 miles) round trip.",
             "Many seabirds live long lives\u2014even small species like storm-petrels. The oldest known Leach\u2019s Storm-Petrel, banded at a breeding colony on Kent Island, New Brunswick, was at least 36 years old."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "7.1-8.7 in (18-22 cm)",
+                "weight": "0.9-2.5 oz (25-69.5 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1 egg",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -22804,7 +23093,13 @@
             "Even though Black-capped Petrels are endangered and only about 100 nests have been located, they are commonly seen at sea, especially in the Gulf Stream off Cape Hatteras, North Carolina\u2014an intriguing pattern that supports the idea of nesting locations on islands other than Hispaniola.",
             "Seabird identification is notoriously hard: petrels and shearwaters fly fast, disappear behind wave crests, and come in only a couple of colors. But the Black-capped Petrel stands out as one of the most distinctive\u2014it's been called a \"flying field mark\"\u2014with its dark head and wings bracketed by a white collar and big white rump patch."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "13.8-18.1 in (35-46 cm)",
+                "weight": "11.6-20.9 oz (329-591 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1 egg",
         "brood_count": null,
         "egg_length": null,
@@ -22856,7 +23151,13 @@
         "behavior": "Dabbler",
         "conservation": "Tipping Point Red Alert",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "16.9 in (43 cm)",
+                "weight": "11.6-22.2 oz (330-629 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1 egg",
         "brood_count": null,
         "egg_length": null,
@@ -22908,7 +23209,13 @@
         "behavior": "Dabbler",
         "conservation": "Watch List",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "10.2-11.0 in (26-28 cm)",
+                "weight": "2.6-4.9 oz (75-139 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1 egg",
         "brood_count": null,
         "egg_length": null,
@@ -23017,7 +23324,13 @@
         "behavior": "Soaring",
         "conservation": "Low Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "15.0-18.5 in (38-47 cm)",
+                "weight": "10.6-20.1 oz (300-570 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1 egg",
         "brood_count": null,
         "egg_length": null,
@@ -23132,7 +23445,13 @@
         "behavior": "Aerial Dive",
         "conservation": "Critically Endangered",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": null,
+                "weight": "12.1-15.0 oz (343-425 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1 egg",
         "brood_count": null,
         "egg_length": null,
@@ -23322,7 +23641,13 @@
             "Great Frigatebirds play with sticks as fledglings. One fledgling picks up a stick and flies upward, with a second young bird chasing after the first until it drops the stick. The second bird then swoops down to chase the stick before it hits the ground or water.",
             "Like many seabirds, Great Frigatebirds are long-lived birds, with a lifespan of 30\u201340 years."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "33.5-41.3 in (85-105 cm)",
+                "weight": "35.3-63.5 oz (1000-1800 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -25439,7 +25764,13 @@
             "Gray Herons usually feed on smaller fish, 10\u201325 cm (4\u201310 inches) long, but some ambitious individuals take fish weighing up to 500 grams (1.1 pounds) and eels that are up to 60 cm (24 inches) long.",
             "Gray Herons live in Eurasia and Africa, but rare individuals stray from their normal range to places like the Lesser Antilles in the Caribbean Sea. Despite the Gray Heron's similarity to Great Blue Heron, some observers have also documented this species from the Atlantic Coast of mainland North America, from Newfoundland to Virginia, and also from Alaska\u2019s Aleutian Islands."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "35.4-38.6 in (90-98 cm)",
+                "weight": "36.0-73.1 oz (1020-2073 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-10 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -27020,7 +27351,13 @@
             "Roadside Hawks don't migrate, but they do move around. Since 1979, the species has occurred in the Lower Rio Grande Valley of Texas, some 300 km (180 miles) outside its typical range, more than 10 times.",
             "Ornithologists have sometimes placed Roadside Hawk in the familiar, widespread genus Buteo , but they currently place it alone in the genus Rupornis . This name, which traces back to the mid-nineteenth century, is derived from the Greek words for \u201cdirty bird.\u201d"
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "13.0-16.1 in (33-41 cm)",
+                "weight": "7.6-18.2 oz (215-515 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-2 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -27587,7 +27924,18 @@
         "fun_facts": [
             "Hawaiian Hawks evolved on the Hawaiian Islands in the absence of small mammals, amphibians, and reptiles, but they have adapted to the introductions of these animals\u2014rats and mice are now common prey items."
         ],
-        "size": {},
+        "size": {
+            "male": {
+                "length": "16.1 in (41 cm)",
+                "weight": "15.6 oz (441 g)",
+                "wingspan": null
+            },
+            "female": {
+                "length": "18.1 in (46 cm)",
+                "weight": "21.4 oz (606 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -28186,7 +28534,13 @@
             "Whiskered Screech-Owls live in tree cavities but can't excavate them on their own; they're reliant on natural cavities and woodpecker holes. Other so-called secondary cavity nesters in the neighborhood include Western Screech, Flammulated, Elf, Northern Pygmy, and Spotted Owls, Elegant Trogon, Sulphur-bellied, Brown-crested, and Dusky-capped Flycatchers, Bridled Titmouse, White-breasted Nuthatch, Brown Creeper, and Bewick\u2019s Wren.",
             "Whiskered Screech-Owls, along with some other owls, appear to have intricate relationships with blind snakes and tree ants. The owls capture blind snakes as food for nestlings, but if the snakes escape being eaten, they remain in the nest cavity and eat ant and fly larvae. Tree ants bite and spray repellent at intruders, while leaving the young owls alone."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.9-7.5 in (15-19 cm)",
+                "weight": "2.5-4.2 oz (70-120 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-4 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -32945,7 +33299,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "14.6-16.9 in (37-43 cm)",
+                "weight": "3.4-5.0 oz (95-143 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-4 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -33021,7 +33381,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.9-7.1 in (15-18 cm)",
+                "weight": "1.5-2.2 oz (43-63 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-6 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -33219,7 +33585,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Near Threatened",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "13.0 in (33 cm)",
+                "weight": "5.3 oz (151 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-4 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -33280,7 +33652,13 @@
             "Rose-throated Becards are not especially social birds, usually occurring alone or in pairs. But they do sometimes form loose \u201cnest associations\u201d with other species, especially flycatchers and orioles. In Oaxaca, Mexico, a becard nested in the same tree with a Tropical Kingbird, Vermilion Flycatcher, and three other species. The becards sometimes even took nesting material from their neighbors\u2019 nest while they were away.",
             "What is a becard? This seemingly simple question has puzzled ornithologists for decades. Rose-throated Becard is one of nearly 20 species of becards, all currently in the genus Pachyramphus . Ornithologists have placed this distinctive group in the cotinga (Cotingidae) or tyrant flycatcher (Tyrannidae) families, at one point even leaving them as \"incertae sedis,\" an acknowledgment that they were temporarily stumped. Since 2011, becards have been placed in Tityridae, along with tityras and several other groups that look very different but are closely related genetically."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "6.3-7.1 in (16-18 cm)",
+                "weight": "1.1 oz (31 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-6 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -35696,7 +36074,13 @@
         "fun_facts": [
             "Nest cavities can be hard to come by, so when they find a good one, Sulphur-bellied Flycatchers move right in\u2026even when the cavity already has an occupant. This species sometimes usurps the nest sites of Dusky-capped Flycatchers and Northern Flickers, building over existing nests and eggs in the process."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "7.1-7.9 in (18-20 cm)",
+                "weight": "1.6-1.7 oz (45-49 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-4 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -36053,7 +36437,13 @@
             "Thick-billed Kingbird migration is poorly understood, but one thing is clear: this species can wander. This flycatcher has turned up in several states and provinces outside its normal range, including Texas, California, Nevada, Utah, Colorado, North Dakota, British Columbia, and even Ontario.",
             "Thick-billed Kingbirds are assertive and loud. In the early 20th century, biologist A. P. Smith called it \"a Kingbird with enormous bill, and pugnacious disposition; enough to make life strenuous for all hawks and ravens within its habitat.\" In the mid-1960s another ornithologist termed it \"Arizona's loudest bird.\""
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "8.7-9.4 in (22-24 cm)",
+                "weight": "1.8-2.1 oz (50-60 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-5 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -37843,7 +38233,13 @@
             "The three elepaio species\u2014Hawaii, Oahu, and Kauai Elepaio\u2014were lumped together into a single species, Elepaio, during the second half of the 20th century. In 2010, the American Ornithologists\u2019 Union split Elepaio into three species again based on genetic, morphological, and behavioral differences.",
             "Elepaio are the only members of the monarch flycatcher family (Monarchidae) that occur in the United States. This large family, with over 100 species, is found in sub-Saharan Africa, southern Asia, Australia, and across tropical Pacific islands."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.5-6.3 in (14-16 cm)",
+                "weight": "0.5-0.6 oz (14-18 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -37904,7 +38300,13 @@
             "The three elepaio species\u2014Hawaii, Oahu, and Kauai Elepaio\u2014were lumped together into a single species, Elepaio, during the second half of the 20th century. In 2010, the American Ornithologists\u2019 Union split Elepaio into three species again based on genetic, morphological, and behavioral differences.",
             "Elepaio are the only members of the monarch flycatcher family (Monarchidae) that occur in the United States. This large family, with over 100 species, is found in sub-Saharan Africa, southern Asia, Australia, and across tropical Pacific islands."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.5-6.3 in (14-16 cm)",
+                "weight": "0.4-0.5 oz (11-15 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -37959,7 +38361,13 @@
             "The three elepaio species\u2014Hawaii, Oahu, and Kauai Elepaio\u2014were lumped together into a single species, Elepaio, during the second half of the 20th century. In 2010, the American Ornithologists\u2019 Union split Elepaio into three species again based on genetic, morphological, and behavioral differences.",
             "Elepaio are the only members of the monarch flycatcher family (Monarchidae) that occur in the United States. This large family, with over 100 species, is found in sub-Saharan Africa, southern Asia, Australia, and across tropical Pacific islands."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.5-6.3 in (14-16 cm)",
+                "weight": "0.4-0.5 oz (11-15 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -38901,7 +39309,13 @@
             "Island Scrub-Jays live only on Santa Cruz Island, a mere 30 km (18 miles) from California Scrub-Jays that live on the mainland, but the island species is typically 15% larger, 40% heavier, and 20% longer-billed. This fits a well-known evolutionary pattern in which island species often become larger or heavier-bodied than their mainland relatives.",
             "How Island Scrub-Jays look and sound varies depending on what habitat they favor. Jays in pine-dominated habitats have longer, shallower bills than birds in oak habitats. Females with these longer bills give faster, higher-pitched rattle calls than females with shorter, deeper bills."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "13.0 in (33 cm)",
+                "weight": "3.9-4.4 oz (110-125 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-5 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -39302,7 +39716,13 @@
             "When Eurasian Magpies do move farther afield, they seem reluctant to cross the open sea. Magpies departing southern Sweden for nearby Denmark\u2014a mere 24 km (15 miles) away\u2014have been observed turning around and returning to Sweden rather than continuing their journey.",
             "Like their crow and jay relatives, Eurasian Magpies are smart\u2014some pairs perform early morning road checks to claim fresh carrion from overnight roadkills."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "18.1-19.7 in (46-50 cm)",
+                "weight": "6.5-9.4 oz (185-268 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "5-7 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -39702,7 +40122,13 @@
             "Some individual jackdaws get good at raiding the nests of other birds and have caused significant egg loss in both Common Murre and Gray Heron colonies. Some even work in tandem to prey on seabird eggs, with one jackdaw luring incubating Atlantic Puffins or Manx Shearwaters out of their burrows so that a second individual can take the eggs.",
             "Jackdaws work hard to maintain their pair bonds. On regular nest visits throughout the year, they preen each other and the male feeds the female as part of a courtship behavior."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "13.4-15.3 in (34-39 cm)",
+                "weight": "4.8-9.3 oz (136-265 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-6 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -39942,7 +40368,13 @@
         "fun_facts": [
             "Crows are hard to tell apart! In the past Tamaulipas Crow has sometimes been lumped with Sinaloa Crow of northwestern Mexico as a single species called the Mexican Crow. Others have considered Tamaulipas Crow to be a subspecies of Fish Crow. Recent genetic research confirms that Tamaulipas and Sinaloa Crows are separate but closely related species, with Fish Crow as their next closest relative."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "14.0-15.6 in (35.5-39.5 cm)",
+                "weight": "6.8-8.4 oz (192-237 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-5 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -40653,7 +41085,13 @@
             "Mexican Chickadee is the southernmost chickadee species in the New World, ranging as far south as Oaxaca, Mexico.",
             "A wide-ranging species in Mexico, the Mexican Chickadee occurs in just two places in the United States: the higher portions of both the Chiricahua Mountains of southeastern Arizona and the Animas Mountains of southwestern New Mexico."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.0 in (12.7 cm)",
+                "weight": "0.3-0.4 oz (7.5-12 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "5-9 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -40974,7 +41412,13 @@
             "Gray-headed Chickadees stock up on food in advance of the long arctic winter. Over the course of a year, a single individual may stash up to 500,000 seeds and insects in conifer needles, lichens, and tree crevices. In a typical winter, though, a bird eats just 15% of its stored food.",
             "Gray-headed Chickadee pairs can hold huge territories covering up to 100 hectares (247 acres). That\u2019s about 20 times the size of a Black-capped Chickadee\u2019s territory."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.3-5.5 in (13.5-14 cm)",
+                "weight": "0.4-0.5 oz (11-14.3 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-11 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -41030,7 +41474,13 @@
             "In 20th-century Europe, when milk was delivered in glass bottles to the doorsteps of homes, Eurasian Blue Tits and Great Tits learned to puncture the bottles\u2019 foil caps to drink the high-fat cream that floated to the top.",
             "For a species that weighs barely more than a 2-euro coin, Eurasian Blue Tits can live a long time\u2014the oldest recorded individual lived 12 years and 4 months."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3-4.7 in (11-12 cm)",
+                "weight": "0.3-0.5 oz (7.5-14.7 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "6-16 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -41683,7 +42133,13 @@
             "Climate change seems to be accelerating the breeding season of Great Tits and Eurasian Blue Tits in Belgium. Between 1979 and 2007, as spring temperatures warmed, the two species sped up their nesting cycles by 2\u20133 days and made fewer second breeding attempts each year.",
             "The oldest recorded Great Tit lived 15 years."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.9-5.9 in (12.5-15 cm)",
+                "weight": "0.4-0.8 oz (11.9-22.1 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-18 eggs",
         "brood_count": "1-3 broods",
         "egg_length": null,
@@ -41913,7 +42369,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "6.9-7.5 in (17.5-19 cm)",
+                "weight": "1.2-1.5 oz (34.6-42.7 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-5 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -42985,7 +43447,13 @@
             "Common Bulbuls hybridize extensively with Black-fronted Bulbuls and Cape Bulbuls in southern Africa.",
             "Neighboring Common Bulbuls share some song phrases with each other and have similar repertoires, but birds just 3 km apart don\u2019t have any song phrases in common."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.9-7.9 in (15-20 cm)",
+                "weight": "1.2-1.8 oz (34-49.5 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-5 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -43091,7 +43559,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "6.7-9.1 in (17-23 cm)",
+                "weight": "0.8-1.1 oz (24-31 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-5 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -43155,7 +43629,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "7.9-9.1 in (20-23 cm)",
+                "weight": "1.1-2.1 oz (31-58.5 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -43288,7 +43768,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.9-7.1 in (15-18 cm)",
+                "weight": "0.3-0.7 oz (9-20.9 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-6 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -43350,7 +43836,13 @@
             "Long-tailed Tits are cooperative breeders, with some nesting pairs assisted by anywhere from one to eight helpers. These helpers, who are typically failed breeders related to the nesting male, help feed the young birds and their efforts usually increase breeding success.",
             "Long-tailed Tits take their nest decorating very seriously. A nesting pair might add up to 3,000 lichen pieces to the outside of the nest and line the inside with 1,500 or more small feathers. The lichen helps camouflage the nest, while the feathers help to insulate it."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.1-6.3 in (13-16 cm)",
+                "weight": "0.2-0.3 oz (6.2-10 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "6-15 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -43609,7 +44101,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.9-4.5 in (10-11.5 cm)",
+                "weight": "0.3-0.5 oz (7.5-13.9 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -43669,7 +44167,13 @@
         "fun_facts": [
             "The name \u201cleiothrix\u201d comes from the Greek words \u201cleios\u201d (smooth or polished) and \u201ctrikhos\u201d (hair)\u2014a reference to the sleek appearance of Red-billed Leiothrix."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.5-5.9 in (14-15 cm)",
+                "weight": "0.6-1.0 oz (18-28 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-5 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -43735,7 +44239,13 @@
         "fun_facts": [
             "\"Hwamei\" is a Chinese word meaning \"painted eyebrows\"\u2014a reference to this bird's bluish eyering and white stripe behind each eye."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "8.3-9.4 in (21-24 cm)",
+                "weight": "1.7-2.6 oz (49-75 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-5 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -44883,7 +45393,13 @@
         "fun_facts": [
             "Ornithologists first described Black-capped Gnatcatcher in Sinaloa, Mexico, in 1864. The species wasn\u2019t found in the United States until June 1971, when a family group was observed in Arizona about 15 km (9 miles) north of the border with Mexico. Since the start of the 21st century, this species has become an annual visitor to southeastern Arizona and occasionally turns up in southwestern New Mexico."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.9-4.7 in (10-12 cm)",
+                "weight": "0.2-0.3 oz (5-8 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -45329,7 +45845,13 @@
             "Eurasian Wrens are resourceful foragers. During winters in southern Norway, with only six hours of daylight to work with, Eurasian Wrens sometimes take advantage of streetlights to begin foraging several hours before sunrise.",
             "The wren family (Troglodytidae) consists of 86 species, but Eurasian Wren is the only one to occur in Europe, Asia, and Africa. (Australia and Antarctica have no wrens at all.) Most wren species occur in the tropics of Central and South America."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.5-3.9 in (9-10 cm)",
+                "weight": "0.2-0.4 oz (6-12 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-9 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -46516,7 +47038,13 @@
             "Common Mynas are smart at finding food and protecting it. At an Australian train station, some mynas learned to enter arriving trains to pick up food scraps, then dart back out at the sound of the \"door closing\" warning. In India, one clever Common Myna took some stale bread and hid it from a group of House Crows by stashing it in a bamboo pole. Once the myna was sure the crows had moved on, the myna retrieved the bread and shared it with its mate.",
             "Common Mynas have been introduced widely around the world, but they are also strong fliers that can colonize new areas on their own. After being introduced to Kauai in the Hawaiian Islands, Common Mynas apparently colonized the island of Nihau on their own, flying back and forth between the two islands across 40 km (25 miles) of ocean."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "9.1-10.2 in (23-26 cm)",
+                "weight": "2.9-5.0 oz (82-143 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-6 eggs",
         "brood_count": "1-3 broods",
         "egg_length": null,
@@ -47906,7 +48434,13 @@
         "fun_facts": [
             "Omao is one of five species in the genus Myadestes that once inhabited the six main Hawaiian islands. This genus\u2014known for its beautiful, ethereal-sounding songs\u2014also includes Townsend\u2019s Solitaire of western North America and seven other solitaires found in Central and South America and the Caribbean. Unfortunately, Omao is the only Hawaiian solitaire that has remained relatively common; two species (Olomao and Puaiohi) are critically endangered, while two others (Kamao and Amaui) are extinct."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "7.1 in (18 cm)",
+                "weight": "1.8 oz (50 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -47964,7 +48498,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Critically Endangered",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "6.5-7.0 in (16.5-17.8 cm)",
+                "weight": "1.3-1.5 oz (37-43 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -48769,7 +49309,13 @@
             "For North Americans, the word \u201cblackbird\u201d conjures up images of Red-winged Blackbirds or Yellow-headed Blackbirds\u2014members of the family Icteridae. But Eurasian Blackbirds are thrushes, in the same family (Turdidae) and genus ( Turdus ) as American Robins.",
             "Female bird song has long been overlooked, but Eurasian Blackbird is one of the more than 600 species where ornithologists have documented female song. Female Eurasian Blackbirds give a soft song in response to male song during courtship."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "9.4-10.6 in (24-27 cm)",
+                "weight": "3.0-3.7 oz (85-105 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-6 eggs",
         "brood_count": "1-3 broods",
         "egg_length": null,
@@ -49015,7 +49561,13 @@
             "Beloved for its melodious song, the common and familiar Clay-colored Thrush\u2014and not flashier choices like Resplendent Quetzal or Three-wattled Bellbird\u2014is the national bird of Costa Rica.",
             "Clay-colored Thrushes regularly visit feeding stations with fruit, and sometimes make appearances at the Cornell Lab\u2019s Panama Fruit Feeder Cam at Canopy Lodge ."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "8.1-10.4 in (20.5-26.5 cm)",
+                "weight": "2.0-3.5 oz (57-100 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-3 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -49085,7 +49637,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Not Evaluated",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "8.7-10.6 in (22-27 cm)",
+                "weight": "0.8-1.5 oz (22-42 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-5 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -49140,7 +49698,13 @@
             "European Robins are well known for following gardeners to capture invertebrates stirred up by their digging. Similarly, when freezing weather drives insects underground, robins follow larger birds such as Ring-necked Pheasants that scratch through the frost layer and turn up insects.",
             "American Robin received its name due to its superficial similarity to European Robin\u2014both have an orange breast\u2014but the two species are not closely related. European Robins are in the Old World Flycatcher family (Muscicapidae) while American Robins are thrushes (Turdidae)\u2014in fact, they are in the same genus ( Turdus ) as Eurasian Blackbirds."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.5 in (14 cm)",
+                "weight": "0.5-0.9 oz (14-25 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-7 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -49232,7 +49796,13 @@
             "The Bluethroat is one of the handful of birds that breed in North America and winter in Asia. Exactly where the American birds go in winter is unknown.",
             "The male Bluethroat is quite striking with its blue and red throat and its flashing reddish tail. However, it normally is very secretive and hard to see as it skulks through thick vegetation. It is easy to see only while it is singing or performing flight displays. When seen in the open, it often jerks or holds its tail up and quickly fans it open to flash the rufous patches at the base."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.5 in (14 cm)",
+                "weight": "0.5-0.8 oz (15-22 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "5-7 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -49355,7 +49925,13 @@
             "During the nonbreeding season in Africa, Northern Wheatears seek out large evergreen trees to stay cool in the shade during the hottest part of the day.",
             "Feeding chicks is a full-time job that just gets more demanding with more daylight. In Sweden, Greenland, and northern Canada, where the summer sun only briefly dips below the horizon, adults feed nestlings over a span of 19\u201320 hours each day."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.7-6.1 in (14.5-15.5 cm)",
+                "weight": "0.6-1.2 oz (18-33 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-8 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -49821,7 +50397,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3 in (11 cm)",
+                "weight": "0.3-0.5 oz (10-14 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-6 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -49867,7 +50449,13 @@
         "behavior": "Ground Forager",
         "conservation": "Endangered",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.5-6.7 in (14-17 cm)",
+                "weight": "0.8-1.0 oz (22.5-27.8 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-8 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -49916,7 +50504,13 @@
             "Scaly-breasted Munias are known by several different names, including Spotted Munia, Nutmeg Mannikin, and Spice Finch.",
             "Some Scaly-breasted Munias get a little carried away during the nest-building process. These small, chickadee-sized birds sometimes add hundreds of grass blades and more than 1,000 grass heads to the nest, resulting in a huge structure the size of a watermelon."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.9-4.9 in (10-12.5 cm)",
+                "weight": "0.4-0.6 oz (12-16 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-6 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -49974,7 +50568,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3-4.7 in (11-12 cm)",
+                "weight": "0.4-0.6 oz (10.1-15.8 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-7 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -50026,7 +50626,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.9 in (10 cm)",
+                "weight": "0.3-0.5 oz (8-15.1 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-6 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -50072,7 +50678,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.7-5.1 in (9.5-13 cm)",
+                "weight": "0.2-0.4 oz (5-11 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -50154,7 +50766,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.7-3.9 in (9.5-10 cm)",
+                "weight": "0.3-0.3 oz (7.2-9.5 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-6 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -50436,7 +51054,13 @@
             "Eastern Yellow Wagtail and Western Yellow Wagtail were long treated as a single species, Yellow Wagtail, but were elevated to species status in 2004 based on genetic and vocal differences. The two species feature an incredible amount of plumage variation\u2014Eastern Yellow Wagtail has 3 subspecies groups and Western Yellow Wagtail has 10\u2014and collectively their breeding ranges stretch from the United Kingdom eastward to Alaska and westernmost Canada. In areas such as South Asia, ornithologists and birders are actively clarifying the nonbreeding status and distribution of the two species (and the various subspecies groups).",
             "The second part of Eastern Yellow Wagtail\u2019s scientific name\u2014 tschutschensis \u2014refers to the Chukchi Peninsula in the Russian Far East, where this species was first described to science."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "6.7 in (17 cm)",
+                "weight": "0.5-0.8 oz (15.1-21.7 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-7 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -50504,7 +51128,13 @@
             "Between an expansive breeding range that includes all of Europe and most of Asia, and a nonbreeding range that includes Southeast Asia, South Asia, and the Middle East, White Wagtail occurs across nearly the entire Eurasian landmass.",
             "During the nonbreeding season, up to six of the nine different White Wagtail subspecies groups (see Regional Differences) can occur together in parts of India."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "6.5-7.1 in (16.5-18 cm)",
+                "weight": "0.6-0.9 oz (17.6-24.6 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-8 eggs",
         "brood_count": "1-3 broods",
         "egg_length": null,
@@ -50637,7 +51267,13 @@
             "The second part of Red-throated Pipit\u2019s scientific name\u2014 cervinus \u2014means \u201cpertaining to a stag, stag-colored\u201d in reference to the deerlike reddish hue of the adult\u2019s throat.",
             "Red-throated Pipit is essentially a Eurasian and African species, but it breeds in small numbers in western Alaska, and each fall a few vagrant individuals\u2014usually juveniles\u2014turn up in California."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.5-5.9 in (14-15 cm)",
+                "weight": "0.6-1.0 oz (16.4-29.3 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-7 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -50987,7 +51623,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Endangered",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3-4.7 in (11-12 cm)",
+                "weight": "0.4-0.5 oz (12.3-14 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -51045,7 +51687,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Critically Endangered",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "7.5 in (19 cm)",
+                "weight": "1.3 oz (38 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -51097,7 +51745,13 @@
         "behavior": "Probing",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.1 in (13 cm)",
+                "weight": "0.5-0.6 oz (14.4-16 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -51173,7 +51827,13 @@
             "Iiwi are not migratory, but they do manage to get around. After the breeding season, Iiwi move both downslope and upslope from nesting sites to feed on native flower blooms. Each night, however, they join large mixed-species groups with Apapane to fly to mid-elevation roosts. In the case of birds foraging at lower elevations, these evening commutes involve flying 3-6 km (1.8\u20133.6 miles) uphill to roost around 1,600 meters (5,200 feet) elevation, well above the range of malaria-carrying mosquitoes.",
             "The oldest recorded Iiwi was a male that was 8 years, 9 months old when it was recaptured during banding operations and released in 2003."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.9 in (15 cm)",
+                "weight": "0.6-0.7 oz (16-20 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-3 eggs",
         "brood_count": "1 brood",
         "egg_length": null,
@@ -51243,7 +51903,13 @@
         "behavior": "Bark Forager",
         "conservation": "Endangered",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.5 in (14 cm)",
+                "weight": "0.9-1.0 oz (26.5-29 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -51301,7 +51967,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Endangered",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.9 in (10 cm)",
+                "weight": "0.3-0.3 oz (9-10 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -51362,7 +52034,13 @@
             "Prior to 1995, the Hawaii, Oahu, and Kauai Amakihis were treated as a single species\u2014Common Amakihi\u2014that occurred on the six largest islands in the Hawaiian archipelago. A fourth species, the Greater Amakihi, occurred in a small area on the island of Hawaii up until the early twentieth century.",
             "Many Hawaiian honeycreeper species are endangered due to introduced avian malaria, destruction of native forest, introduced predators, and other factors. Thankfully, the Hawaii Amakihi has a healthier conservation outlook, with an estimated population of 400,000 to 800,000 mature individuals occurring on three of the main Hawaiian Islands. Hawaii Amakihi has remained relatively common in part because low-elevation populations of this species have evolved some degree of resistance to avian malaria, which has devastated other honeycreeper species."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3 in (11 cm)",
+                "weight": "0.5 oz (13 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -51440,7 +52118,13 @@
         "fun_facts": [
             "Prior to 1995, the Hawaii, Oahu, and Kauai Amakihis were treated as a single species\u2014Common Amakihi\u2014that occurred on the six largest islands in the Hawaiian archipelago. A fourth species, the Greater Amakihi, occurred in a small area on the island of Hawaii up until the early twentieth century."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3 in (11 cm)",
+                "weight": "0.5 oz (13 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -51488,7 +52172,13 @@
         "fun_facts": [
             "Prior to 1995, the Hawaii, Oahu, and Kauai Amakihis were treated as a single species\u2014Common Amakihi\u2014that occurred on the six largest islands in the Hawaiian archipelago. A fourth species, the Greater Amakihi, occurred in a small area on the island of Hawaii up until the early twentieth century."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3 in (11 cm)",
+                "weight": "0.6 oz (17 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -51546,7 +52236,13 @@
         "behavior": "Bark Forager",
         "conservation": "Endangered",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3-5.1 in (11-13 cm)",
+                "weight": "0.5 oz (14.5 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -51604,7 +52300,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Critically Endangered",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.9 in (10 cm)",
+                "weight": "0.3-0.4 oz (10-12 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -51662,7 +52364,13 @@
         "behavior": "Foliage Gleaner",
         "conservation": "Endangered",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.9 in (10 cm)",
+                "weight": "0.3-0.5 oz (9.2-13 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -52443,7 +53151,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3-5.1 in (11-13 cm)",
+                "weight": "0.3-0.6 oz (8.5-16.2 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-4 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -53080,7 +53794,13 @@
             "Since 2003, European Goldfinches have bred along the western shore of Lake Michigan between Chicago and Milwaukee. This population is thought to have originated from large-scale releases in Illinois, but is now considered self-sustaining and numbers several hundred to a few thousand individuals.",
             "European Goldfinches are experts at using their tweezerlike bills to extract hard-to-get seeds from plants. One individual in Armenia ate 30 seeds from a sunflower head in a single hour."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.2-5.8 in (10.6-14.7 cm)",
+                "weight": "0.4-1.1 oz (10.8-30 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "4-6 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -55184,7 +55904,13 @@
             "Male Five-striped Sparrows might not be the most musical birds\u2014their songs are short and simple\u2014but they draw from an extensive playlist. Researchers have documented some males with repertoires consisting of more than 200 different songs.",
             "The U.S. breeding population of Five-striped Sparrow is one of the smallest of any bird in the country. The species is restricted to a narrow elevation range (1,060\u20131,220 meters) in isolated canyons in southeastern Arizona, where only about 50 singing males were encountered during surveys in the early 1990s."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.2-5.7 in (13.3-14.5 cm)",
+                "weight": "0.7 oz (19 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-4 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -59734,7 +60460,13 @@
             "The female Spot-breasted Oriole often sings. Her song is usually simpler and has a thinner tone than the male's song.",
             "Unlike most North American orioles where the males are bright and the females are dull, both sexes of the Spot-breasted Oriole are bright and look alike. This pattern of sexes looking alike and colorful is common in tropical orioles."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "8.3-9.4 in (21-24 cm)",
+                "weight": "1.8 oz (50 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -62394,7 +63126,13 @@
             "Among birds that regularly occur in the United States, Colima Warbler is one of the hardest to see. The first step is to travel to Big Bend National Park, tucked in a remote corner of western Texas. The warblers only occur at higher elevations, though, so seeing one requires hiking several miles into the rugged backcountry of the park to reach their breeding habitat.",
             "Despite its name, this warbler is rarely encountered in the western Mexican state of Colima. It occurs regularly, though, on the slopes of Volc\u00e1n Nevado de Colima in neighboring Jalisco."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.7-5.1 in (12-13 cm)",
+                "weight": "0.3-0.4 oz (8-11.5 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-4 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -63864,7 +64602,13 @@
             "Tropical Parula\u2019s breeding range just barely extends into southern Texas. It was once fairly common in the Lower Rio Grande Valley, but that population disappeared after a major freeze in 1951. Tropical Parulas eventually recolonized that area, and neighboring counties to the north, where they occur in oak woodland.",
             "The second part of Tropical Parula\u2019s scientific name, Setophaga pitiayumi , comes from Guarani, a language spoken in parts of central South America. In Guarani, the name Puihti\u00e1-y\u00fa-m\u00ed means \u201clittle yellow chest.\u201d"
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3-4.5 in (10.8-11.4 cm)",
+                "weight": "0.2-0.3 oz (6.5-8 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-5 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -64404,7 +65148,13 @@
             "In 2025, ornithologists split Yellow Warbler into two species: the nonmigratory Mangrove Yellow Warbler, which is widespread in coastal mangroves of the Americas, and the migratory Northern Yellow Warbler, a familiar breeding bird of the U.S. and Canada.",
             "Mangrove Yellow Warbler is a widespread Neotropical species whose range just reaches the United States in two spots: extreme southern Texas and the lower Florida Keys. Males in Texas sport a full chestnut head, while those in the Florida Keys have a yellow face and chestnut crown."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3-5.1 in (11-13 cm)",
+                "weight": "0.3-0.4 oz (9-11 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-4 eggs",
         "brood_count": "1-2 broods",
         "egg_length": "0.7-0.8 in (1.7-2 cm)",
@@ -65945,7 +66695,13 @@
             "Ornithologists have long debated whether Rufous-capped Warbler and Chestnut-capped Warbler should be treated as one or two species. In 2021, the American Ornithological Society chose to split them into two species based on differences in plumage, song, and body measurements.",
             "Rufous-capped Warbler occurs from northern Guatemala to northeastern and northwestern Mexico, and it is also a rare visitor (and breeder) in the southwestern United States. In the 21st century, this species has become a nearly annual visitor to southeastern Arizona, and it also turns up in Texas in many years."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.1 in (13 cm)",
+                "weight": "0.4 oz (11 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-4 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -66831,7 +67587,13 @@
             "Flame-colored Tanager is one of a few bird species seen eating army ants. Many tropical birds visit army ant swarms, but nearly all feed on other insects fleeing the marauding ants. Flame-colored Tanager has been seen eating army ant \"soldiers\" as well as the wasp pupae and larvae they were carrying.",
             "When is a tanager not a tanager? When it\u2019s a cardinal. In 2009, ornithologists moved Flame-colored, Western, and Scarlet Tanagers, along with the six other species in the genus Piranga from the tanager family (Thraupidae) to the cardinal family (Cardinalidae)."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "7.1-7.5 in (18-19 cm)",
+                "weight": "1.1-1.7 oz (32-48.4 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-3 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -67872,7 +68634,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "7.5 in (19 cm)",
+                "weight": "1.6-1.7 oz (45-48 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "1-5 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -67936,7 +68704,13 @@
         "behavior": "Ground Forager",
         "conservation": "Least Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "6.5 in (16.5 cm)",
+                "weight": "0.6-0.9 oz (17-24.5 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "3-4 eggs",
         "brood_count": null,
         "egg_length": null,
@@ -67994,7 +68768,13 @@
         "behavior": "Ground Forager",
         "conservation": "Low Concern",
         "fun_facts": [],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "5.3-5.9 in (13.5-15 cm)",
+                "weight": "0.4-0.8 oz (12-23.4 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": null,
         "brood_count": null,
         "egg_length": null,
@@ -68078,7 +68858,13 @@
         "fun_facts": [
             "Both parts of Blue-black Grassquit\u2019s scientific name ( Volatinia jacarina ) refer to males\u2019 conspicuous display. Volatinia is derived from the Spanish word for \u201cacrobatic,\u201d while jacarina comes from a Tup\u00ed name from Brazil meaning \u201cshe who flies up and down.\u201d"
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.4-4.3 in (8.7-10.9 cm)",
+                "weight": "0.3-0.4 oz (8-12 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-3 eggs",
         "brood_count": "1-3 broods",
         "egg_length": null,
@@ -68157,7 +68943,13 @@
             "Ornithologists formerly treated Morelet\u2019s Seedeater as part of White-collared Seedeater, but they split that species into Morelet\u2019s and Cinnamon-rumped Seedeaters in 2018 based on genetic and plumage differences.",
             "Although adult White-collared Seedeaters are seed specialists, parents feed their nestlings mainly insects, which are rich in protein. Once they've become fledglings, they'll switch to eating almost exclusively grass seeds for the rest of their lives."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "4.3 in (11 cm)",
+                "weight": "0.2-0.4 oz (6.3-12 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-4 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
@@ -68226,7 +69018,13 @@
             "Bananaquits are sometimes uninvited guests at open-air restaurants in the Caribbean and northern South America. Some birds in these areas are very bold, even taking sugar from occupied tables.",
             "Bananaquits look and act a lot like warblers, and at times have been placed in the New World warbler family (Parulidae) or in their own family (Coerebidae). Using modern genetic techniques, ornithologists now treat Bananaquit as a member of the tanager family (Thraupidae)."
         ],
-        "size": {},
+        "size": {
+            "both_sexes": {
+                "length": "3.9-4.3 in (10-11 cm)",
+                "weight": "0.2-0.5 oz (6.4-14.2 g)",
+                "wingspan": null
+            }
+        },
         "clutch_size": "2-4 eggs",
         "brood_count": "1-2 broods",
         "egg_length": null,
