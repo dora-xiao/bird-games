@@ -766,3 +766,21 @@ button {
             invert(76%) sepia(15%) saturate(800%)
             hue-rotate(211deg) brightness(96%) contrast(91%);
 }
+
+/* Grey out icons when hints are locked */
+.hint-tile.locked .hint-bird-icon {
+    filter: grayscale(1) brightness(0.65) opacity(0.5);
+}
+
+.hint-tile.locked svg {
+    opacity: 0.35;
+}
+
+/* Give-up icon when disabled */
+.give-up-tile:disabled {
+    color: #686671;
+    border-color: var(--border);
+    background: #302f37;
+    opacity: 0.6;
+    cursor: not-allowed;
+}

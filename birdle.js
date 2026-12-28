@@ -647,33 +647,53 @@ function submitGuess(bird) {
 
 // AUTOCOMPLETE
 
-function searchBirds(query) {
-    const term = normalize(query);
+function normalize(str) {
+    return str
+        .toLowerCase()
+        .replace(/[-–—]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+}
 
-    if (!term) return [];
+function searchBirds(query) {
+    const queryWords = normalize(query).split(' ').filter(Boolean);
+
+    if (!queryWords.length) return [];
 
     return birds
-        .filter(bird =>
-            normalize(bird.species_name).includes(term)
-        )
-        .sort((a, b) => {
-            const aName = normalize(a.species_name);
-            const bName = normalize(b.species_name);
+        .map(bird => {
+            const name = normalize(bird.species_name);
+            const nameWords = name.split(' ');
 
-            const aStarts = aName.startsWith(term);
-            const bStarts = bName.startsWith(term);
+            let matchedWords = 0;
+            let consecutiveMatches = 0;
 
-            if (aStarts && !bStarts) return -1;
-            if (!aStarts && bStarts) return 1;
+            for (const word of queryWords) {
+                if (nameWords.some(nameWord => nameWord.startsWith(word))) {
+                    matchedWords++;
+                }
+            }
 
-            return aName.localeCompare(bName);
+            // Prioritize matches where words appear in sequence
+            for (let i = 0; i <= nameWords.length - queryWords.length; i++) {
+                const sequenceMatches = queryWords.every(
+                    (word, j) => nameWords[i + j].startsWith(word)
+                );
+
+                if (sequenceMatches) {
+                    consecutiveMatches = queryWords.length;
+                    break;
+                }
+            }
+
+            return {
+                bird,
+                score: matchedWords * 10 + consecutiveMatches * 5
+            };
         })
-        .filter(bird =>
-            !guesses.some(
-                guessed =>
-                    guessed.species_name === bird.species_name
-            )
-        );
+        .filter(result => result.score > 0)
+        .sort((a, b) => b.score - a.score)
+        .map(result => result.bird);
 }
 
 function updateDropdown() {
