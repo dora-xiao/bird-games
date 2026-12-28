@@ -18,6 +18,8 @@
     --na: #44434c;
 }
 
+/* GENERAL */
+
 .birdle-page {
     min-height: 100vh;
     padding: 26px 0 60px;
@@ -28,7 +30,7 @@
     margin: 0 auto;
 }
 
-/* Header */
+/* HEADER */
 
 .birdle-header {
     height: 44px;
@@ -53,7 +55,7 @@
     width: 36px;
     height: 36px;
     color: var(--muted);
-    transition: color 0.2s;
+    transition: color 0.2s ease;
 }
 
 .back-button:hover {
@@ -80,7 +82,6 @@
     font-size: 0.8rem;
     font-weight: 600;
     cursor: pointer;
-    transition: 0.2s;
 }
 
 .new-game-button:hover {
@@ -88,7 +89,7 @@
     border-color: var(--accent);
 }
 
-/* Hints */
+/* HINTS */
 
 .hint-container {
     padding: 16px;
@@ -100,9 +101,11 @@
 
 .hint-grid {
     display: grid;
-    grid-template-columns: repeat(4, 54px);
+    grid-template-columns: repeat(5, 54px);
     justify-content: center;
+    align-items: center;
     gap: 12px;
+    width: 100%;
 }
 
 .hint-tile {
@@ -110,20 +113,30 @@
     display: flex;
     justify-content: center;
     align-items: center;
+
     width: 54px;
     height: 54px;
-    padding: 12px;
+    min-width: 54px;
+    min-height: 54px;
+    max-width: 54px;
+    max-height: 54px;
+
+    aspect-ratio: 1 / 1;
+    box-sizing: border-box;
+    padding: 0;
+
     border: 1px solid var(--accent);
     border-radius: 9px;
     background: var(--surface);
     color: var(--accent);
     cursor: pointer;
-    transition: 0.2s;
 }
 
 .hint-tile svg {
-    width: 27px;
-    height: 27px;
+    width: 25px;
+    height: 25px;
+    display: block;
+    flex-shrink: 0;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.7;
@@ -131,14 +144,17 @@
     stroke-linejoin: round;
 }
 
-.hint-tile .filled-bird {
-    fill: currentColor;
-    stroke: currentColor;
-}
-
 .hint-aa {
     font-size: 1.25rem;
     font-weight: 650;
+}
+
+.hint-bird-icon {
+    width: 27px;
+    height: 27px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
 }
 
 .hint-tile.locked {
@@ -150,7 +166,6 @@
 
 .hint-tile.unlocked:hover {
     background: #393343;
-    transform: translateY(-2px);
 }
 
 .hint-progress {
@@ -160,7 +175,20 @@
     margin-top: 12px;
 }
 
-/* Search */
+/* GIVE UP */
+
+.give-up-tile {
+    color: #f08080;
+    border-color: #a94c55;
+    background: rgba(190, 55, 70, 0.12);
+}
+
+.give-up-tile:hover {
+    background: rgba(190, 55, 70, 0.25);
+    border-color: #e06b78;
+}
+
+/* SEARCH */
 
 .search-section {
     position: relative;
@@ -185,6 +213,7 @@
     font-size: 0.95rem;
     outline: none;
     transition: border-color 0.2s, opacity 0.2s;
+    box-sizing: border-box;
 }
 
 #bird-search:focus {
@@ -248,7 +277,7 @@
     font-size: 0.85rem;
 }
 
-/* Guess grid */
+/* GUESS GRID */
 
 .guesses-section {
     width: 100%;
@@ -257,9 +286,7 @@
 .guess-grid-header,
 .guess-row {
     display: grid;
-    grid-template-columns:
-        132px
-        repeat(9, minmax(58px, 1fr));
+    grid-template-columns: 132px repeat(9, minmax(58px, 1fr));
     gap: 5px;
     min-width: 0;
 }
@@ -430,11 +457,66 @@
     content: "";
 }
 
+/* GUESS REVEAL ANIMATION */
+
+.guess-animate .guess-tile {
+    opacity: 0;
+    transform: rotateX(90deg);
+    animation: tileReveal 0.45s ease forwards;
+}
+
+.guess-animate .guess-tile:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.guess-animate .guess-tile:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.guess-animate .guess-tile:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.guess-animate .guess-tile:nth-child(5) {
+    animation-delay: 0.4s;
+}
+
+.guess-animate .guess-tile:nth-child(6) {
+    animation-delay: 0.5s;
+}
+
+.guess-animate .guess-tile:nth-child(7) {
+    animation-delay: 0.6s;
+}
+
+.guess-animate .guess-tile:nth-child(8) {
+    animation-delay: 0.7s;
+}
+
+.guess-animate .guess-tile:nth-child(9) {
+    animation-delay: 0.8s;
+}
+
+.guess-animate .guess-tile:nth-child(10) {
+    animation-delay: 0.9s;
+}
+
+@keyframes tileReveal {
+    from {
+        opacity: 0;
+        transform: rotateX(90deg);
+    }
+    to {
+        opacity: 1;
+        transform: rotateX(0deg);
+    }
+}
+
 .guess-list:empty::after {
     content: "";
 }
 
-/* Modal */
+/* MODAL */
 
 .hint-modal {
     position: fixed;
@@ -519,6 +601,24 @@
     margin-top: 10px;
 }
 
+/* BUTTON MOVEMENT RESET */
+
+button,
+button:hover,
+button:focus,
+button:active {
+    transform: none !important;
+}
+
+button {
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+/* TABLET AND MOBILE */
+
 @media (max-width: 650px) {
     .birdle-container {
         width: calc(100% - 24px);
@@ -545,6 +645,25 @@
         padding: 13px;
     }
 
+    .hint-grid {
+        gap: 8px;
+        grid-template-columns: repeat(5, 48px);
+    }
+
+    .hint-tile {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        min-height: 48px;
+        max-width: 48px;
+        max-height: 48px;
+    }
+
+    .hint-bird-icon {
+        width: 23px;
+        height: 23px;
+    }
+
     .guess-grid-header,
     .guess-row {
         grid-template-columns: 112px repeat(9, 58px);
@@ -561,10 +680,6 @@
 
     .guess-grid-header,
     .guess-list {
-        width: max-content;
-    }
-
-    .guess-grid-header {
         width: max-content;
     }
 
@@ -593,7 +708,21 @@
     }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 390px) {
+    .hint-grid {
+        gap: 6px;
+        grid-template-columns: repeat(5, 44px);
+    }
+
+    .hint-tile {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        min-height: 44px;
+        max-width: 44px;
+        max-height: 44px;
+    }
+
     .guess-grid-header,
     .guess-row {
         grid-template-columns: 100px repeat(9, 54px);
@@ -616,13 +745,24 @@
     }
 }
 
+/* ACCESSIBILITY */
+
 @media (prefers-reduced-motion: reduce) {
-    .guess-row {
+    .guess-row,
+    .guess-animate .guess-tile {
         animation: none;
+        opacity: 1;
+        transform: none;
     }
 
     * {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
     }
+}
+
+.hint-bird-icon {
+    filter: brightness(0) saturate(100%)
+            invert(76%) sepia(15%) saturate(800%)
+            hue-rotate(211deg) brightness(96%) contrast(91%);
 }

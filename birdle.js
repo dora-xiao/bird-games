@@ -536,9 +536,11 @@ function compareTrait(guessBird, targetBird, category) {
 
 // GUESS RENDERING
 
-function renderGuess(bird) {
+function renderGuess(bird, animate = false) {
     const row = document.createElement("div");
-    row.className = "guess-row";
+    row.className = animate
+        ? "guess-row guess-animate"
+        : "guess-row";
 
     const birdCell = document.createElement("div");
     birdCell.className = "guess-bird";
@@ -591,8 +593,8 @@ function renderGuess(bird) {
 function renderGame() {
     guessList.innerHTML = "";
 
-    [...guesses].reverse().forEach(bird => {
-        guessList.appendChild(renderGuess(bird));
+    [...guesses].reverse().forEach((bird, index) => {
+        guessList.appendChild(renderGuess(bird, index === 0));
     });
 
     renderHints();
@@ -812,7 +814,8 @@ window.addEventListener("scroll", () => {
 
 function renderHints() {
     hintButtons.forEach((button, index) => {
-        const unlocked = index < hintsUnlocked;
+        const isGiveUp = button.dataset.hint === "give-up";
+        const unlocked = isGiveUp || index < hintsUnlocked;
 
         button.disabled = !unlocked;
         button.classList.toggle("locked", !unlocked);
@@ -829,7 +832,6 @@ function renderHints() {
         hintProgress.textContent = "All hints unlocked";
     }
 }
-
 
 // MODALS
 
@@ -946,6 +948,13 @@ hintButtons.forEach(button => {
 
             case "main":
                 showImageHint("image_2", "Main Photo");
+                break;
+            
+            case "give-up":
+                if (confirm("Reveal answer?")) {
+                    const answer = target.species_name;
+                    submitGuess(target);
+                }
                 break;
         }
     });

@@ -62,19 +62,24 @@
                             data-hint="alternate"
                             aria-label="Alternate photo hint"
                             disabled>
-                        <svg viewBox="0 0 24 24">
-                            <path d="M12 3c-4.2 0-7 3.8-7 8 0 5 7 10 7 10s7-5 7-10c0-4.2-2.8-8-7-8Z"/>
-                            <circle cx="12" cy="10" r="2"/>
-                        </svg>
+                        <img src="data/bird_icon.png" alt="" class="hint-bird-icon">
                     </button>
 
                     <button class="hint-tile locked"
                             data-hint="main"
                             aria-label="Main photo hint"
                             disabled>
-                        <svg viewBox="0 0 24 24" class="filled-bird">
-                            <path d="M12 3c-4.2 0-7 3.8-7 8 0 5 7 10 7 10s7-5 7-10c0-4.2-2.8-8-7-8Z"/>
-                            <circle cx="12" cy="10" r="2"/>
+                        <img src="data/bird_icon_filled.png" alt="" class="hint-bird-icon">
+                    </button>
+
+                    <button class="hint-tile give-up-tile"
+                            data-hint="give-up"
+                            type="button">
+                        <svg viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round">
+                            <circle cx="10.5" cy="10.5" r="6.5"/>
+                            <path d="m15.5 15.5 5 5"/>
                         </svg>
                     </button>
 
